@@ -100,11 +100,13 @@ An end-to-end solution for all your image-related needs.
 
 [Tefter](https://tefter.io) - Tefter is a bookmarking app for individuals and teams. There is a Slack integration to collaborate with your team. Tefter is free for open source teams.
 
+[PastorAgenda](https://pastoragenda.com) - Privacy-first online scheduling and calendar management platform for pastors, ministry leaders, and churches with custom booking pages, Google Calendar sync, and automated reminders.
+
 ## SMS & Messaging
 
 [Twilio](https://twilio.com/) - Build apps that communicate with everyone in the world. Voice & Video, Messaging, and Authentication APIs for every application.
 
-[SendBird](https://sendbird.com/) - Messaging SDK & chat API for mobile apps and websites. Enable in-app messaging for your mobile apps and websites using SendBird messaging SDK and chat API.
+[SendBird](https://sendbird.com) - Messaging SDK & chat API for mobile apps and websites. Enable in-app messaging for your mobile apps and websites using SendBird messaging SDK and chat API.
 
 [MessageBird](https://www.messagebird.com) - A messaging API that is packed with features and customizable parameters that enable high volume and demanding message senders to use the platform with ease.
 
@@ -175,7 +177,7 @@ receive and track email effortlessly.
 
 ## Chat & Support
 
-[Stream Chat](https://getstream.io/chat/) – Build real-time chat in less time. Rapidly ship in-app messaging with our highly reliable chat infrastructure. Drive in-app conversion, engagement, and retention with the Stream Chat messaging platform API & SDKs.
+[Stream Chat](https://getstream.io/chat/) – Build real-time chat in less time. Rapidly ship in-app messaging with our highly reliable chat infrastructure. Drive in-app conversion, engagement, and retention with the Stream Chat messaging platform API & SDKs.
 
 [Intercom](https://intercom.com) - Intercom makes customer messaging products for sales, marketing, and support teams, connected on one platform.
 
