@@ -227,3 +227,5 @@ receive and track email effortlessly.
 ## Content Management Systems
 
 [Tipe](https://tipe.io) - Next generation API-first CMS. Create your content with powerful editing tools and access it from anywhere with a GraphQL or REST API.
+
+[Cachecool](https://cache.cool) - Website builder for small-business sites: pick a finished template, edit the text, images and links, and publish to a subdomain or your own domain. Per-page SEO, contact forms and static caching. Free to start; can also be self-hosted.
