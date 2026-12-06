@@ -219,6 +219,8 @@ receive and track email effortlessly.
 
 [Big ML](https://bigml.com/api/) - BigML is user-friendly and developer-friendly Machine learning API that mainly concentrates on decision trees.
 
+[Kling AI](https://kling.ai/) - Generative AI video and image SaaS platform offering REST APIs and a hosted OAuth 2.1 MCP server (`https://kling.ai/mcp/plugin`) for developers and AI agents.
+
 
 ## Customer Data Management
 
