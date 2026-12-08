@@ -159,6 +159,8 @@ receive and track email effortlessly.
 
 [Bill](https://bill.com) - Get paid 2x-3x faster with ACH and credit cards. Magically simple business payments that work with your accounting software.
 
+[IMBA Wallet Agent API](https://api-docs.imbawallet.com) - Ed25519-signed REST API (OpenAPI 3.0.3) and MIT MCP servers for programmatic USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs (150+ countries), and ~20,000 digital gift cards.
+
 ## Payroll
 
 [JustWorks](https://justworks.com) - Big or small, all teams deserve the best. JustWorks is leveling the playing field with seamless payroll, great and affordable benefits, and comprehensive compliance coverage, all in one cutting-edge product designed for you to work fearlessly.
