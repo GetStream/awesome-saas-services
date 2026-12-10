@@ -184,6 +184,7 @@ receive and track email effortlessly.
 [Jitbit](https://www.jitbit.com) - Neat and affordable customer service app (email, live chat, mobile apps etc.)
 
 [Kommunicate](https://www.kommunicate.io/) - Live Chat, FAQs and Bots integration for Customer Support.
+* [CommsAdvisor](https://commsadvisor.com) - Side-by-side comparisons of VoIP, cloud phone, and business messaging platforms.
 
 ## Social Media
 
