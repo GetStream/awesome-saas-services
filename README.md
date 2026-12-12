@@ -51,6 +51,8 @@ As always, please feel free to make Pull Requests to add additional offerings th
 
 ## Sales
 
+[FairValid](https://fairvalid.com) - Verify supplied email addresses or bulk lists and find business contacts with FairMatch. Dashboard, REST API and hosted MCP access; account required, 300 shared free credits monthly, paid top-ups available.
+
 [HubSpot](https://www.hubspot.com) - Generate leads, close deals & manage your pipeline with the Hubspot growth stack.
 
 [SalesforceIQ](https://www.salesforceiq.com/) - SalesforceIQ is an out-of-the-box sales app that gets your team up and running in minutes.
