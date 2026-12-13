@@ -159,6 +159,8 @@ receive and track email effortlessly.
 
 [Bill](https://bill.com) - Get paid 2x-3x faster with ACH and credit cards. Magically simple business payments that work with your accounting software.
 
+[Caravel Pay](https://caravelpay.app) - Hosted checkout service for online stores, hosting panels, and APIs: buyers pay by card, Apple Pay, Google Pay, PayPal, or Venmo, and payouts settle automatically in USDC on Polygon to your self-custody wallet (2% Caravel fee on top of card provider fees).
+
 ## Payroll
 
 [JustWorks](https://justworks.com) - Big or small, all teams deserve the best. JustWorks is leveling the playing field with seamless payroll, great and affordable benefits, and comprehensive compliance coverage, all in one cutting-edge product designed for you to work fearlessly.
