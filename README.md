@@ -118,6 +118,8 @@ An end-to-end solution for all your image-related needs.
 
 [Form2Channel](https://form2channel.com/) - Free service to receive html form submissions directly to Google Sheets, Email, Slack, Telegram or Http. No coding necessary.
 
+[USPS Mail MCP](https://mcpmails.com/physical) - Zero-API-key hosted Streamable HTTP MCP server (`https://mcpmails.com/mcp/physical`, 19 tools) and MIT stdio CLI ([GitHub](https://github.com/FlicLabs/usps-mail-mcp)) for sending real physical USPS postcards ($1.99), First-Class letters ($2.49), Handwritten Letters with real Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), and EDDM drops via Stripe Checkout or HTTP x402 Base USDC.
+
 ## Authentication
 
 [Auth0](https://auth0.com) - Add authentication to your web and mobile apps in under 10 minutes.
