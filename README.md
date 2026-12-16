@@ -100,6 +100,8 @@ An end-to-end solution for all your image-related needs.
 
 [Tefter](https://tefter.io) - Tefter is a bookmarking app for individuals and teams. There is a Slack integration to collaborate with your team. Tefter is free for open source teams.
 
+[FlashSlides](https://flashslides.com/) - AI presentation generator and YouTube-to-PPTX converter (`https://flashslides.com/youtube-to-ppt`) with REST API and MCP server for creating editable PowerPoint slide decks.
+
 ## SMS & Messaging
 
 [Twilio](https://twilio.com/) - Build apps that communicate with everyone in the world. Voice & Video, Messaging, and Authentication APIs for every application.
