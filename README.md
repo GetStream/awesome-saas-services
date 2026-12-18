@@ -178,6 +178,7 @@ receive and track email effortlessly.
 [Stream Chat](https://getstream.io/chat/) – Build real-time chat in less time. Rapidly ship in-app messaging with our highly reliable chat infrastructure. Drive in-app conversion, engagement, and retention with the Stream Chat messaging platform API & SDKs.
 
 [Intercom](https://intercom.com) - Intercom makes customer messaging products for sales, marketing, and support teams, connected on one platform.
+[FeedLog](https://feedlog.ai/) - Open-source AI customer support for SaaS teams, with in-app chat, human handoff, and feature requests captured from support conversations.
 
 [Desk](https://desk.com) - Customer support software that makes customers happy.
 
