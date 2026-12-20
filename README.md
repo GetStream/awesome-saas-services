@@ -207,6 +207,8 @@ receive and track email effortlessly.
 
 [Invision](https://www.invisionapp.com/) - The world's leading prototyping, collaboration & workflow platform.
 
+[Kite (kite.new)](https://kite.new) - Agent-first design tool with full Figma-class editing. Humans + agents on one canvas. Hosted MCP.
+
 ## Security
 
 [Virushee](https://virushee.com/) - Privacy-oriented, file/data scanning service utilizing hybrid heuristic and AI-assisted engine.
