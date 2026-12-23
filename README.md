@@ -57,6 +57,8 @@ As always, please feel free to make Pull Requests to add additional offerings th
 
 [RealtimeCRM](https://realtimecrm.co.uk/) - RealtimeCRM lets you manage your contacts, enrich your leads and track your opportunities through a sales pipeline as well as schedule appointments, integrate with finance systems like Xero and Mail automation platforms such as MailChimp.
 
+[Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line AI parallel dialer), Unified Inbox, 2-way Attio and HubSpot sync, and Connected Apps MCP.
+
 ## Data, Analytics & Monitoring
 
 [AppSignal](https://appsignal.com) - Catch errors, track performance, monitor hosts, detect anomalies — all in one tool.
