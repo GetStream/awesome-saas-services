@@ -92,6 +92,8 @@ An end-to-end solution for all your image-related needs.
 
 [Taskade](https://taskade.com/) - Taskade is a cross-platform collaboration tool for teams. Create team checklists, notes, and outlines, and chat together in real-time.
 
+[AIVECTURE Camille](https://aivecture.com) - AI employee for distributors: answers quote requests 24/7 and prepares quotes for human approval.
+
 [Reminder Bot](https://reminderbot.io/) - Receive regular grouped messages for daily, weekly or monthly routines. Once setup this chat bot will send you notifications to ensure that your tasks are completed and logged over time.
 
 [Metatask](https://metatask.io/) - Metatask automates management of repeating business workflows, admin work, HR processes. A simple and flexible workflow management app.
