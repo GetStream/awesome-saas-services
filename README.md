@@ -220,6 +220,8 @@ receive and track email effortlessly.
 [Big ML](https://bigml.com/api/) - BigML is user-friendly and developer-friendly Machine learning API that mainly concentrates on decision trees.
 
 
+[Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc, "Pushing the AI frontier". No sign-up needed; free models S1 Mini, S1, S1 Pro, S2, Coder and S3, premium S4 and S4.1, with tools and reasoning supported. All models trained by Seb AI Inc. Also offers [Seb AI Studio](https://sebaioffical.lovable.app/webstudio) and an [API](https://sebaioffical.lovable.app/api/sebaiapi).
+
 ## Customer Data Management
 
 [Hull](https://www.hull.io/) - Powerful customer data platform to combine, cleanse, enrich, and sync any customer data across all your tools in real-time.
