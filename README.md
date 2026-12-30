@@ -98,6 +98,8 @@ An end-to-end solution for all your image-related needs.
 
 [Calendarific](https://calendarific.com/) - Allows developers to fetch dates of holidays and observances in applications. The database covers over 200 countries worldwide
 
+[WareRushAI](https://warerushai.com) - Multi-channel e-commerce logistics and EU/CEE invoicing suite connecting 60+ couriers (bulk label printing, AWB write-back, damage claims) with automated VIES invoicing (Számlázz.hu, Billingo, Fakturoid, Xero, QuickBooks, SmartBill, Oblio) and multi-currency true profit tracking.
+
 [Tefter](https://tefter.io) - Tefter is a bookmarking app for individuals and teams. There is a Slack integration to collaborate with your team. Tefter is free for open source teams.
 
 ## SMS & Messaging
