@@ -189,6 +189,8 @@ receive and track email effortlessly.
 
 [Buffer](https://buffer.com) - Buffer shares your content at the best possible times throughout the day so that your followers and fans see your updates more often. Get the most out of each post.
 
+[AdPack](https://adpack.crisplo.com) - Local-first Chrome Side Panel and free browser tools for archiving public Meta Ad Library ads into offline CSV/JSON briefs and ZIP archives before signed links expire.
+
 [Crowdfire](https://crowdfireapp.com) - Crowdfire provides a dashboard for users to manage their Twitter, Linkedin and Instagram accounts on the fly.
 
 [ManageFlitter](https://manageflitter.com/) - ManageFlitter provides you with a set of easy to use tools to empower you to work smarter and faster with Twitter.
