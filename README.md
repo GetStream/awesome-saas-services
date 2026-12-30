@@ -209,6 +209,8 @@ receive and track email effortlessly.
 
 ## Security
 
+[ACRDraft](https://acrdraft.crisplo.com/) - Local-first WCAG 2.1 AA accessibility auditing extension (Chrome & Edge) and VPAT® 2.5 ACR drafting workbench with zero DOM uploads.
+
 [Virushee](https://virushee.com/) - Privacy-oriented, file/data scanning service utilizing hybrid heuristic and AI-assisted engine.
 
 ## Machine Learning
