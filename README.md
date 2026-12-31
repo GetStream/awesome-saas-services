@@ -100,6 +100,10 @@ An end-to-end solution for all your image-related needs.
 
 [Tefter](https://tefter.io) - Tefter is a bookmarking app for individuals and teams. There is a Slack integration to collaborate with your team. Tefter is free for open source teams.
 
+[Amazon VAT Auditor & Reclaim Estimator](https://amazon-vat.metamirror.club/) - Zero-login EU/UK VAT reclaim estimator, Art. 59c €10,000 cross-border threshold & UK non-resident FBA auditor, and client-side Chrome extension ([CWS v1.1.4](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg), [69 release assets](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)).
+
+[Coupang Settlement & VAT Reconciler](https://coupang.metamirror.club/) - Zero-login Coupang split-delivery VAT checker, 104M KRW simplified-to-general regime switch & e-tax auditor, and client-side Chrome extension ([CWS v1.3.2](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb), [69 release assets](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2)).
+
 ## SMS & Messaging
 
 [Twilio](https://twilio.com/) - Build apps that communicate with everyone in the world. Voice & Video, Messaging, and Authentication APIs for every application.
