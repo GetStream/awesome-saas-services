@@ -177,6 +177,8 @@ receive and track email effortlessly.
 
 [Stream Chat](https://getstream.io/chat/) – Build real-time chat in less time. Rapidly ship in-app messaging with our highly reliable chat infrastructure. Drive in-app conversion, engagement, and retention with the Stream Chat messaging platform API & SDKs.
 
+[ChatPine](https://chatpine.com/) - Answer questions from product documentation and pass the thread to a support agent in a shared inbox.
+
 [Intercom](https://intercom.com) - Intercom makes customer messaging products for sales, marketing, and support teams, connected on one platform.
 
 [Desk](https://desk.com) - Customer support software that makes customers happy.
