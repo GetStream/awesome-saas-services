@@ -7,6 +7,7 @@ As always, please feel free to make Pull Requests to add additional offerings th
 ## Our Favorites for 2020
 
 * [Stream](https://getstream.io) (Of course)
+* [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for agencies with wholesale pricing, 5-point leak audits, and a free reseller margin calculator.
 * [Algolia](https://algolia.com)
 * [Pusher](https://pusher.com)
 * [Postman](https://getpostman.com)
